@@ -6,7 +6,9 @@ aaa_root:
 banners:
   motd: 'You shall not pass. Unless you are authorized. Then you shall pass.
 
-    EOF'
+    EOF
+
+    '
 config_end: true
 daemon_terminattr:
   cvaddrs:
@@ -84,6 +86,15 @@ local_users:
   sha512_password: $6$arista$0FpsUDwfrMbb3GxltUfo6rQAUtbELYXLbKXqfg8S0bHdlLD4oNJCE4uxfRuTLyFM1mC.3M3u0Cb0wR4fs3.ft0
   ssh_key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCaQPumHJfD9Ov1LI30rSlvW6hkzKhKw/gWS+A9DDTFvr4gRNJGNiXVHVxeulo22Vrff2UCINrOP1ytyQLzCeuJw/ybcBclYw3ppNXzcoxx1OehM/KREf8ZX4ttQlbZVJEzr/XgPUtY/Fzq4p00/ZS8WyDHZtXPkH8AgC0L9/kaOEdvSQesKDk1kdCOPkqRI+c5UjsyaLoW5rBtrheT/mBF+Fanla9Hc6EbXvPVt8Z5jx9u14JBb5vrugArqs4vcW05kHj2n8HGFyRt+D/8m79Oe6meKTGZr9kPof7Y5n6L0fAbQcg5b2yIu6M3DaVPgkUE2WmhLOETiH/tuHyva0lv
     arista@dcs-avd-lab-1-8426a803-eos
+logging:
+  vrfs:
+  - name: default
+    source_interface: Management0
+    hosts:
+    - name: 10.200.0.108
+      protocol: udp
+    - name: 10.200.1.108
+      protocol: udp
 management_api_http:
   enable_https: true
   enable_vrfs:
